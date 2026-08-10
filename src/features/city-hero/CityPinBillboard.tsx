@@ -1,6 +1,7 @@
 /**
  * Screen-aligned pin + city name + crest as HTML (portal-friendly).
- * North of Berlin: name left of pin, crest right of name (avoids header clip).
+ * North or east of Berlin: name left of pin, crest right of name — clears the
+ * header for coastal cities and keeps eastern labels from spilling off the map.
  * Location: src/features/city-hero/CityPinBillboard.tsx
  */
 "use client";
@@ -22,11 +23,24 @@ type Props = {
 const PIN_PATH =
   "M0 0 L-9.5 -20.5 C-16 -30 -11 -46 0 -46 C11 -46 16 -30 9.5 -20.5 Z";
 
-/** Cities north of Berlin place the label beside the pin, not above it. */
+/** Geographic hinge for pin-label placement (Berlin centre). */
 const BERLIN_LATITUDE = 52.52;
+const BERLIN_LONGITUDE = 13.405;
 
 export function isNorthOfBerlin(latitude: number): boolean {
   return latitude > BERLIN_LATITUDE;
+}
+
+export function isEastOfBerlin(longitude: number): boolean {
+  return longitude > BERLIN_LONGITUDE;
+}
+
+/** Label sits left of the pin for cities north or east of Berlin. */
+export function placeLabelBesidePin(
+  latitude: number,
+  longitude: number,
+): boolean {
+  return isNorthOfBerlin(latitude) || isEastOfBerlin(longitude);
 }
 
 export function CityPinBillboard({
@@ -42,7 +56,7 @@ export function CityPinBillboard({
   const s = (pinScale / 100) * unit;
   const crestOk = Boolean(showCrest && city.crestUrl);
   const label = city.name;
-  const beside = isNorthOfBerlin(city.latitude);
+  const beside = placeLabelBesidePin(city.latitude, city.longitude);
 
   // The marker annotates the map, it does not compete with it. At the previous
   // sizes the name outweighed the whole silhouette it was pointing into.
@@ -76,8 +90,8 @@ export function CityPinBillboard({
             marginBottom: beside ? pinH * 0.06 : 0,
           }}
         >
-          {/* North of Berlin: Name then Crest (crest right of name).
-              Elsewhere: Crest then Name (crest left of name). */}
+          {/* Beside (north/east of Berlin): Name then Crest (crest right of name).
+              Above (south-west, incl. Berlin): Crest then Name. */}
           {beside ? (
             <>
               {showLabel ? (

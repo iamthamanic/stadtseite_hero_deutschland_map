@@ -17,7 +17,7 @@ import {
 import { CityLocationMarker } from "@/features/city-hero/CityLocationMarker";
 import {
   CityPinBillboard,
-  isNorthOfBerlin,
+  placeLabelBesidePin,
 } from "@/features/city-hero/CityPinBillboard";
 import type { CityHeroCity } from "@/features/city-hero/heroVisualTypes";
 import type { ClampedVisualSettings } from "@/lib/geo/clampVisual";
@@ -437,7 +437,10 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
       {marker && pinScreen && typeof document !== "undefined"
         ? createPortal(
             (() => {
-              const beside = isNorthOfBerlin(city.latitude);
+              const beside = placeLabelBesidePin(
+                city.latitude,
+                city.longitude,
+              );
               // Pin tip is bottom-center of the pin SVG (40 user units wide).
               const pinHalfPx =
                 ((visual.pin_scale / 100) * pinScreen.unit * 40) / 2;
