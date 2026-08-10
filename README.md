@@ -2,7 +2,8 @@
 
 Deterministischer Stadtseiten-Hero: Foto + SVG-Deutschlandkarte mit Marker — Storyblok steuert die Optik, Geografie ist vorberechnet.
 
-See [docs/PRD.md](docs/PRD.md) for full product scope.
+See [docs/PRD.md](docs/PRD.md) for full product scope.  
+**Host-Übergabe:** [docs/HOST_INTEGRATION.md](docs/HOST_INTEGRATION.md) (Checkliste für Integration in hv123-website-bp7).
 
 ## Prerequisites
 
@@ -23,6 +24,16 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) or the Berlin demo: [http://localhost:3000/demo/halteverbot-berlin](http://localhost:3000/demo/halteverbot-berlin)
+
+- Full host chrome (nav + form): `/demo/halteverbot-berlin`
+- Storyblok visual only: `/demo/halteverbot-berlin?chrome=0`
+
+### Load performance (demo)
+
+- Hero photo: `/demo-hero-photo.jpg` (~139 KB; webp optional)
+- PLZ index: lazy `/data/plz-demo-lookup.generated.json` (not in JS bundle); idle-preloaded
+- Map geometry: async `/data/germany-map.generated.json` + `<link rel="preload">`
+- Long-cache headers for `/data/*`, `/assets/*`, hero webp
 
 ## Checks
 
@@ -47,14 +58,19 @@ palette tokens rather than literals — see `docs/UI_STYLEGUIDE.md` → Hero blu
 
 ```bash
 npm run geo:update      # download → generate → validate → report
-npm run geo:generate
+npm run geo:generate    # Destatis Gemeinden → cities.generated.json (~10k)
 npm run geo:validate
-npm run geo:report
+npm run geo:report      # includes primary-PLZ match / remap counts
+npm run geo:match       # name match vs GERMAN_CITIES + localities
+npm run geo:sync-host   # copy cities + postcode-points into host module
 npm run geo:test
 npm run geo:localities          # PLZ → Ortsname
+npm run geo:demo-lookup         # compact PLZ index for instant demo pin moves
 npm run geo:crests:enrich       # AGS + crest index from Wikidata cache / local files
 npm run geo:crests:sync:missing # resume Commons downloads (rate-limited)
 ```
+
+Destatis XLSX is downloaded into `scripts/geo/.cache/` (gitignored). Without it, `geo:generate` falls back to the 10-city seed.
 
 ## Project structure
 

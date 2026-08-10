@@ -40,6 +40,12 @@ export type ClampedVisualSettings = {
   pin_glow: number;
   show_city_label: boolean;
   show_city_crest: boolean;
+  /**
+   * How the city name is rendered next to the pin.
+   * - plain: white outlined text (legacy map label)
+   * - ortsschild: yellow German town-entry sign, name only
+   */
+  city_label_style: "plain" | "ortsschild";
   mobile_image_position_x: number | null;
   mobile_image_position_y: number | null;
   mobile_image_scale: number | null;
@@ -57,6 +63,8 @@ const PRESETS = new Set([
   "subtle",
   "custom",
 ]);
+
+const LABEL_STYLES = new Set(["plain", "ortsschild"]);
 
 function num(value: unknown, fallback: number): number {
   if (typeof value === "number" && Number.isFinite(value)) return value;
@@ -139,6 +147,13 @@ export function clampVisualSettings(
     pin_glow: clamp(num(r.pin_glow, 70), 0, 100),
     show_city_label: bool(r.show_city_label, true),
     show_city_crest: bool(r.show_city_crest, true),
+    city_label_style: (() => {
+      const raw =
+        typeof r.city_label_style === "string" ? r.city_label_style : "plain";
+      return LABEL_STYLES.has(raw)
+        ? (raw as ClampedVisualSettings["city_label_style"])
+        : "plain";
+    })(),
     mobile_image_position_x: (() => {
       const v = optNum(r.mobile_image_position_x);
       return v === null ? null : clamp(v, 0, 100);

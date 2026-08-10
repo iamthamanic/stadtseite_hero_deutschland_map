@@ -20,9 +20,10 @@ Quelle: [`src/app/demo/halteverbot-berlin/page.tsx`](../src/app/demo/halteverbot
 | `image_fade_strength` | `100` | Maximale Fade-Länge |
 | `image_position_x` | `22` | Foto-Framing horizontal |
 | `image_position_y` | `50` | Foto-Framing vertikal → `shiftPx ≈ 28` |
+| `image_scale` | `100` | immer ≥ 100 — darunter Letterboxing / leere Ränder |
 | `map_position_x` | `84` | Horizontaler Nudge-Anker |
-| `map_position_y` | `48` | Vertikaler Nudge-Anker (Neutral = 48) |
-| `map_scale` | `190` | Layout-Höhe (nahe Clamp-Decke 200) |
+| `map_position_y` | `30` | etwas höher, Abstand zum Formular |
+| `map_scale` | `165` | kleiner als 190, Süddeutschland bleibt über dem Formular sichtbar |
 | `map_opacity` | `100` | |
 | `map_glow` | `100` | Bloom / Rim / Mesh-Intensität |
 | `map_blue_intensity` | `100` | Fill-Deckkraft |
@@ -120,8 +121,8 @@ Mit `image_fade_start = 36` und `image_fade_strength = 100`:
 
 ### 3.4 Foto-Shift (Schild unter Navbar)
 
-`shiftPx = max(20, round(28 + (posY − 50) × 0.85))`  
-bei `image_position_y = 50` → **28 px** nach unten.
+`shiftPx = max(0, round(28 + (posY − 50) × 0.85))`  
+bei `image_position_y = 50` → **28 px** nach unten. `image_scale` nie unter 100 (sonst Letterbox).
 
 ---
 

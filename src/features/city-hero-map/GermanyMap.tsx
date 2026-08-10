@@ -17,8 +17,8 @@ import {
 import { CityLocationMarker } from "@/features/city-hero/CityLocationMarker";
 import {
   CityPinBillboard,
-  placeLabelBesidePin,
 } from "@/features/city-hero/CityPinBillboard";
+import { resolvePinLabelPlacement } from "@/features/city-hero/pinLabelPlacement";
 import type { CityHeroCity } from "@/features/city-hero/heroVisualTypes";
 import type { ClampedVisualSettings } from "@/lib/geo/clampVisual";
 
@@ -437,7 +437,7 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
       {marker && pinScreen && typeof document !== "undefined"
         ? createPortal(
             (() => {
-              const beside = placeLabelBesidePin(
+              const placement = resolvePinLabelPlacement(
                 city.latitude,
                 city.longitude,
               );
@@ -454,19 +454,24 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
                 pinScreen.top,
                 HEADER_SAFE_PX + pinHeightPx,
               );
+              // Anchor the pin tip on the geo point:
+              // - left/above: tip is the bottom of the billboard stack
+              // - below: tip is the bottom of the pin only (label hangs under)
+              const transform =
+                placement === "left"
+                  ? `translate(calc(-100% + ${pinHalfPx}px), -100%)`
+                  : placement === "below"
+                    ? `translate(-50%, -${pinHeightPx}px)`
+                    : "translate(-50%, -100%)";
               return (
                 <div
                   data-city-marker-billboard-host="true"
-                  data-city-pin-placement={beside ? "left" : "above"}
+                  data-city-pin-placement={placement}
                   style={{
                     position: "fixed",
                     left: pinScreen.left,
                     top: topPx,
-                    // Beside: keep pin tip on the point, label extends left.
-                    // Above: center the stack over the tip.
-                    transform: beside
-                      ? `translate(calc(-100% + ${pinHalfPx}px), -100%)`
-                      : "translate(-50%, -100%)",
+                    transform,
                     pointerEvents: "none",
                     zIndex: 40,
                   }}
@@ -480,6 +485,7 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
                     pinStroke={styles.pinStroke}
                     showLabel={visual.show_city_label}
                     showCrest={visual.show_city_crest}
+                    labelStyle={visual.city_label_style}
                   />
                 </div>
               );

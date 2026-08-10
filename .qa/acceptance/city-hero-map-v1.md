@@ -78,7 +78,7 @@ Roadmap: PRD Phase 1–3 foundation (Stufe A) — no `.qa/design/product-roadmap
 
 ## Implementation Notes
 
-- Files touched: Next.js app scaffold; `src/features/city-hero/*`; `src/features/city-hero-map/*`; `src/lib/geo/*`; `scripts/geo/*`; `src/data/generated/*`; `docs/storyblok/city_hero_visual.schema.json`; demo `/demo/halteverbot-berlin`; GH workflow `geo-update`
+- Files touched: Next.js app scaffold; `src/features/city-hero/*`; `src/features/city-hero-map/*`; `src/lib/geo/*`; `scripts/geo/*`; `src/data/generated/*`; `docs/storyblok/city_hero_map_visual.schema.json`; demo `/demo/halteverbot-berlin`; GH workflow `geo-update`
 - Unit tests: `src/lib/geo/geo.test.ts` (6 passing)
 - Known limitations:
   - Destatis GV-ISys still seed-based until official export is dropped in cache

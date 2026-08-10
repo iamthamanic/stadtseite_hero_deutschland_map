@@ -26,7 +26,7 @@ Jede deutsche PLZ soll am City-Hero-Pin den Ortsnamen und — wo verfügbar — 
 ## Regression
 - [ ] Demo Berlin lädt Map + Pin
 - [ ] PLZ `80331` → München + Wappen
-- [ ] Formular-Status zeigt `Pin: {Ort} · {PLZ}`
+- [ ] Formular-Status-Zeile „Pin: …“ ist entfernt (Ort nur auf der Karte / Ortsschild)
 
 ## Assumptions
 - V1 deckt alle PLZs mit **Name** ab; **Wappen** für alle Gemeinden, die Wikidata P94 + erfolgreichen lokalen Download haben (nicht zwingend 100 % aller 6k Namen in einem Lauf — Resume-fähig)

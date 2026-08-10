@@ -16,10 +16,10 @@ import { validateGeoData } from "./validate-geo-data";
 async function main(): Promise<void> {
   downloadDestatis();
   await downloadBkg();
-  generateCityIndex();
   generateCityAssets();
   generateMapGeometry();
   await generateGoldenPostcodePoints();
+  generateCityIndex();
   validateGeoData();
   generateGeoReport();
   console.log("geo:update complete");

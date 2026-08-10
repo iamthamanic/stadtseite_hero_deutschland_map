@@ -1,13 +1,13 @@
 /**
- * Storyblok component schema for city_hero_visual (Management API import / docs).
- * Location: docs/storyblok/city_hero_visual.schema.json
+ * Storyblok component schema for city_hero_map_visual (Management API import / docs).
+ * Location: docs/storyblok/city_hero_map_visual.schema.json
  *
  * Response structure (blok): numeric/boolean art-direction fields only —
  * no geography. See docs/PRD.md §18.
  */
 {
-  "name": "city_hero_visual",
-  "display_name": "City Hero Visual",
+  "name": "city_hero_map_visual",
+  "display_name": "City Hero Map Visual",
   "is_root": false,
   "is_nestable": true,
   "component_group_name": "Hero",
@@ -36,7 +36,12 @@
     "desktop_show_map": { "type": "boolean", "default_value": true },
     "mobile_show_photo": { "type": "boolean", "default_value": false },
     "mobile_show_map": { "type": "boolean", "default_value": true },
-    "left_image": { "type": "asset" },
+    "left_image": {
+      "type": "asset",
+      "display_name": "Hero-Foto (links)",
+      "required": true,
+      "description": "Stadt-/Schild-Foto für die linke Hero-Seite. Empfohlen: ≥1920×1080, Querformat. Nicht das klassische Hintergrundbild der city_page."
+    },
     "image_position_x": { "type": "number", "default_value": 50 },
     "image_position_y": { "type": "number", "default_value": 50 },
     "image_scale": { "type": "number", "default_value": 100 },
@@ -63,6 +68,15 @@
     "pin_glow": { "type": "number", "default_value": 70 },
     "show_city_label": { "type": "boolean", "default_value": true },
     "show_city_crest": { "type": "boolean", "default_value": true },
+    "city_label_style": {
+      "type": "option",
+      "options": [
+        { "name": "plain", "value": "plain" },
+        { "name": "ortsschild", "value": "ortsschild" }
+      ],
+      "default_value": "plain",
+      "description": "City name next to the pin: white map label or yellow German Ortsschild."
+    },
     "mobile_image_position_x": { "type": "number" },
     "mobile_image_position_y": { "type": "number" },
     "mobile_image_scale": { "type": "number" },

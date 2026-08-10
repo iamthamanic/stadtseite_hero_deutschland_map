@@ -1,0 +1,354 @@
+# City name match report
+
+Generated at: 2026-08-10T10:31:35.918Z
+Query source: GERMAN_CITIES + plz-localities unique names
+Cities index size: 10757
+Queries: 6162
+
+| Status | Count |
+| --- | ---: |
+| matched | 5476 |
+| ambiguous | 307 |
+| unmatched | 379 |
+
+## Ambiguous
+
+- **Gollenberg**: 12063094 Gollenberg; 07134031 Gollenberg
+- **Woltersdorf**: 12067544 Woltersdorf; 01053134 Woltersdorf; 03354025 Woltersdorf
+- **Mittenwalde**: 12061332 Mittenwalde; 12073404 Mittenwalde
+- **Schwerin**: 12061448 Schwerin; 13004000 Schwerin
+- **Friedland**: 12067137 Friedland; 13071035 Friedland; 03159013 Friedland
+- **Basedow**: 13071007 Basedow; 01053006 Basedow
+- **Altenhof**: 13071003 Altenhof; 01058004 Altenhof
+- **Blankensee**: 13071011 Blankensee; 13075012 Blankensee
+- **Benz**: 13074004 Benz; 13075010 Benz
+- **Papendorf**: 13072077 Papendorf; 13075104 Papendorf
+- **Elmenhorst**: 13073023 Elmenhorst; 01053027 Elmenhorst; 01062016 Elmenhorst
+- **Altenkirchen**: 13073004 Altenkirchen; 07336004 Altenkirchen
+- **Berge**: 12070028 Berge; 03459009 Berge
+- **Rosengarten**: 03353029 Rosengarten; 08127100 Rosengarten
+- **Dohren**: 03353006 Dohren; 03454009 Dohren
+- **Heidenau**: 14628160 Heidenau; 03353018 Heidenau
+- **Asendorf**: 03251002 Asendorf; 03353002 Asendorf
+- **Drage**: 01054023 Drage; 01061024 Drage; 03353007 Drage
+- **Bargstedt**: 01058011 Bargstedt; 03359005 Bargstedt
+- **Estorf**: 03256006 Estorf; 03359016 Estorf
+- **Neuenkirchen**: 13071108 Neuenkirchen; 13073059 Neuenkirchen; 13075101 Neuenkirchen; 13075102 Neuenkirchen; 01051075 Neuenkirchen; 03251028 Neuenkirchen; 03352038 Neuenkirchen; 03358017 Neuenkirchen; 03359033 Neuenkirchen; 03459027 Neuenkirchen; 05566060 Neuenkirchen
+- **Oberndorf**: 03352042 Oberndorf; 07333055 Oberndorf
+- **Schenefeld**: 01056044 Schenefeld; 01061097 Schenefeld
+- **Tangstedt**: 01056047 Tangstedt; 01062076 Tangstedt
+- **Hamfelde**: 01053049 Hamfelde; 01062026 Hamfelde
+- **Neukirchen**: 01054086 Neukirchen; 01055031 Neukirchen; 06634017 Neukirchen; 09278154 Neukirchen
+- **Seedorf**: 01053117 Seedorf; 01060075 Seedorf; 03357042 Seedorf
+- **Mölln**: 13071102 Mölln; 01053090 Mölln
+- **Buchholz**: 13071020 Buchholz; 01051012 Buchholz; 01053018 Buchholz; 03257008 Buchholz
+- **Hohenfelde**: 13072047 Hohenfelde; 01057029 Hohenfelde; 01061041 Hohenfelde; 01062033 Hohenfelde
+- **Osterby**: 01058123 Osterby; 01059151 Osterby
+- **Kappeln**: 01059045 Kappeln; 07336049 Kappeln
+- **Fuhlendorf**: 13073025 Fuhlendorf; 01060023 Fuhlendorf
+- **Bokel**: 01056006 Bokel; 01058021 Bokel
+- **Hollingstedt**: 01051053 Hollingstedt; 01059039 Hollingstedt
+- **Steinberg**: 14523380 Steinberg; 01059164 Steinberg
+- **Quickborn**: 01051089 Quickborn; 01056041 Quickborn
+- **Holm**: 01054048 Holm; 01056028 Holm
+- **Hennstedt**: 01051049 Hennstedt; 01061036 Hennstedt
+- **Breitenberg**: 01061016 Breitenberg; 09275118 Breitenberg
+- **Albersdorf**: 16074001 Albersdorf; 01051001 Albersdorf
+- **Kleve**: 01051060 Kleve; 01061052 Kleve; 05154036 Kleve
+- **Husum**: 01054056 Husum; 03256016 Husum
+- **Bockhorn**: 03455025 Bockhorn; 09177113 Bockhorn
+- **Blomberg**: 03462001 Blomberg; 05766016 Blomberg
+- **Ihlow**: 12072157 Ihlow; 03452012 Ihlow
+- **Borstel**: 01060013 Borstel; 03251008 Borstel
+- **Elsdorf**: 03357013 Elsdorf; 05362016 Elsdorf
+- **Bergen**: 14523050 Bergen; 03351004 Bergen; 07134006 Bergen; 09189113 Bergen; 09577115 Bergen
+- **Steinhorst**: 01053122 Steinhorst; 03151029 Steinhorst
+- **Barum**: 03355007 Barum; 03360003 Barum
+- **Hanstedt**: 03353016 Hanstedt; 03360010 Hanstedt
+- **Hemmingen**: 03241007 Hemmingen; 08118027 Hemmingen
+- **Burgdorf**: 03158004 Burgdorf; 03241003 Burgdorf
+- **Minden**: 05770024 Minden; 07232082 Minden
+- **Lage**: 03456013 Lage; 05766040 Lage
+- **Lichtenau**: 14522330 Lichtenau; 05774028 Lichtenau; 08216028 Lichtenau; 09571175 Lichtenau
+- **Steinhagen**: 13072101 Steinhagen; 13073087 Steinhagen; 05754040 Steinhagen
+- **Homberg**: 07143244 Homberg; 07336044 Homberg
+- **Schwarzenborn**: 06634023 Schwarzenborn; 07231116 Schwarzenborn
+- **Lichtenfels**: 06635016 Lichtenfels; 09478139 Lichtenfels
+- **Allendorf**: 16073001 Allendorf; 07141001 Allendorf
+- **Gemünden**: 07140041 Gemünden; 07143224 Gemünden
+- **Laubach**: 06531010 Laubach; 07135052 Laubach; 07140079 Laubach
+- **Linden**: 01051068 Linden; 06531012 Linden; 07143258 Linden; 07335023 Linden
+- **Staufenberg**: 03159034 Staufenberg; 06531017 Staufenberg
+- **Rabenau**: 14628300 Rabenau; 06531015 Rabenau
+- **Herborn**: 06532012 Herborn; 07134038 Herborn
+- **Breitscheid**: 06532004 Breitscheid; 07138006 Breitscheid; 07339007 Breitscheid
+- **Petersberg**: 15088295 Petersberg; 16074067 Petersberg; 06631020 Petersberg; 07340037 Petersberg
+- **Nentershausen**: 06632013 Nentershausen; 07143051 Nentershausen
+- **Kirchheim**: 06632011 Kirchheim; 09679153 Kirchheim
+- **Neuenstein**: 06632014 Neuenstein; 08126058 Neuenstein
+- **Friedewald**: 06632006 Friedewald; 07132036 Friedewald
+- **Schwalmtal**: 05166024 Schwalmtal; 06535017 Schwalmtal
+- **Lauterbach**: 16063049 Lauterbach; 08325036 Lauterbach
+- **Wartenberg**: 06535019 Wartenberg; 09177143 Wartenberg
+- **Rosdorf**: 01061093 Rosdorf; 03159029 Rosdorf
+- **Weißenborn**: 16074109 Weißenborn; 06636015 Weißenborn
+- **Halle**: 03255016 Halle; 03456008 Halle
+- **Burg**: 15086015 Burg; 07232022 Burg
+- **Marl**: 03251025 Marl; 05562024 Marl
+- **Oberhausen**: 05119000 Oberhausen; 07337058 Oberhausen; 09185150 Oberhausen; 09190135 Oberhausen
+- **Kranenburg**: 03359029 Kranenburg; 05154040 Kranenburg
+- **Münster**: 05515000 Münster; 09779187 Münster
+- **Greven**: 13076055 Greven; 05566012 Greven
+- **Senden**: 05558044 Senden; 09775152 Senden
+- **Wettringen**: 05566096 Wettringen; 09571222 Wettringen
+- **Steinfeld**: 01059080 Steinfeld; 07337076 Steinfeld; 09677186 Steinfeld
+- **Holdorf**: 13074033 Holdorf; 03460005 Holdorf
+- **Lengerich**: 03454031 Lengerich; 05566040 Lengerich
+- **Bergheim**: 05362008 Bergheim; 09185118 Bergheim
+- **Brühl**: 05362012 Brühl; 08226009 Brühl
+- **Heimbach**: 05358012 Heimbach; 07134036 Heimbach
+- **Alsdorf**: 05334004 Alsdorf; 07132002 Alsdorf; 07232002 Alsdorf
+- **Bornheim**: 05382012 Bornheim; 07331012 Bornheim; 07337014 Bornheim
+- **Meckenheim**: 05382032 Meckenheim; 07332035 Meckenheim
+- **Asbach**: 07134004 Asbach; 07138003 Asbach
+- **Blankenheim**: 15087070 Blankenheim; 05366008 Blankenheim
+- **Dahlem**: 03355012 Dahlem; 05366012 Dahlem; 07232024 Dahlem
+- … and 207 more
+
+## Unmatched
+
+- Buckow
+- Lübben (Spreewald)
+- Alt Zauche-Wußwerk
+- Berkholz-Meyenburg
+- Bernau
+- Neubrandenburg
+- Neukalen
+- Ankershagen
+- Neustrelitz
+- Woldegk
+- Ueckermünde
+- Karlshagen
+- Zinnowitz
+- Koserow
+- Greifswald
+- Rostock
+- Graal-Müritz
+- Kühlungsborn
+- Güstrow
+- Ribnitz-Damgarten
+- Ahrenshoop
+- Zingst
+- Born a. Darß
+- Glowe
+- Insel Hiddensee
+- Baabe
+- Binz
+- Bardowick
+- Artlenburg
+- Freiburg (Elbe)
+- Kellenhusen
+- Alt Mölln
+- Boltenhagen
+- Insel Poel
+- Behrensdorf
+- Schülp bei Rendsburg
+- Glücksburg
+- Oldenburg
+- Wangerooge
+- Juist
+- Leer
+- Detern
+- Brake
+- Siedenburg
+- Bruchhausen-Vilsen
+- Bücken
+- Rotenburg
+- Hude (Oldenburg)
+- Ottersberg
+- Wienhausen
+- Bad Bodenteich
+- Dannenberg
+- Hitzacker
+- Clenze
+- Bergen an der Dumme
+- Gartow
+- Ebstorf
+- Osterheide
+- Ahlden
+- Salzhemmendorf
+- Gronau
+- Eime
+- Delligsen
+- Duingen
+- Hagenburg
+- Nienburg/Weser
+- Steyerberg
+- Uchte
+- Diepenau
+- Drakenburg
+- Wiedensahl
+- Aerzen
+- Coppenbrügge
+- Ottenstein
+- Enger
+- Lügde
+- Hövelhof
+- Harsewinkel
+- Kassel
+- Kaufungen
+- Spangenberg
+- Borgentreich
+- Wolfhagen
+- Vöhl
+- Edertal
+- Fritzlar
+- Schwalmstadt
+- Frielendorf
+- Frankenberg
+- Wetter
+- Battenberg
+- Frankenau
+- Haina
+- Hatzfeld
+- Neustadt
+- Heuchelheim
+- Butzbach
+- Dillenburg
+- Weilmünster
+- Mengerskirchen
+- Merenberg
+- Hünfeld
+- Gersfeld
+- Eiterfeld
+- Burghaun
+- Rasdorf
+- Rotenburg an der Fulda
+- Heringen
+- Philippsthal
+- Niederaula
+- Breitenbach am Herzberg
+- Steinau an der Straße
+- Bovenden
+- Adelebsen
+- Nörten-Hardenberg
+- Bodenfelde
+- Bad Lauterberg
+- Osterode
+- Bad Grund
+- Bodenwerder
+- Lauenförde
+- Brome
+- Apenburg-Winterfeld
+- Clausthal-Zellerfeld
+- Hahausen
+- Harsleben
+- Ilsenburg
+- Oschersleben
+- Erkrath
+- Brüggen
+- Radevormwald
+- Hückeswagen
+- Solingen
+- Leichlingen
+- Grefrath
+- Saerbeck
+- Horstmar
+- Gescher
+- Hilter
+- Dissen
+- Lohne
+- Barnstorf
+- Essen/Oldenburg
+- Kerpen
+- Roetgen
+- Stolberg
+- Hamm (Sieg)
+- Schwerte
+- Ennepetal
+- Menden
+- Sundern
+- Meschede
+- Eslohe
+- Bromskirchen
+- Reichelsheim
+- Friedrichsdorf
+- Bad Homburg vor der Höhe
+- Schmitten
+- Oberursel
+- Kronberg
+- Neu-Isenburg
+- Hanau
+- Seligenstadt
+- Gelnhausen
+- Obernburg am Main
+- Karlstein am Main
+- Kahl am Main
+- Stockstadt am Main
+- Sulzbach am Main
+- Erlenbach am Main
+- Klingenberg am Main
+- Wörth am Main
+- Darmstadt
+- Riedstadt
+- Gernsheim
+- Biebesheim
+- Stockstadt
+- Heppenheim
+- Lorsch
+- Höchst im Odenwald
+- Hirschhorn
+- Hochheim
+- Geisenheim
+- Flörsheim
+- Villmar
+- Kelkheim
+- Hattersheim
+- Bad Soden
+- Liederbach
+- Sankt Ingbert
+- Sankt Wendel
+- Ensdorf/Saar
+- Landstuhl
+- Herxheim
+- Sankt Peter
+- Endingen
+- Bahlingen
+- Eichstetten
+- Riegel
+- Rheinhausen
+- … and 179 more
+
+## Matched sample (first 30)
+
+- Berlin → 11000000 Berlin (PLZ 10178)
+- Hamburg → 02000000 Hamburg (PLZ 20095)
+- München → 09162000 München (PLZ 80331)
+- Köln → 05315000 Köln (PLZ 50667)
+- Frankfurt am Main → 06412000 Frankfurt am Main (PLZ 60311)
+- Stuttgart → 08111000 Stuttgart (PLZ 70173)
+- Düsseldorf → 05111000 Düsseldorf (PLZ 40213)
+- Dortmund → 05913000 Dortmund (PLZ 44135)
+- Essen → 05113000 Essen (PLZ 45127)
+- Leipzig → 14713000 Leipzig (PLZ 04109)
+- Bremen → 04011000 Bremen (PLZ 28195)
+- Dresden → 14612000 Dresden (PLZ 01067)
+- Hannover → 03241001 Hannover (PLZ 30159)
+- Nürnberg → 09564000 Nürnberg (PLZ 90403)
+- Schönefeld → 12061433 Schönefeld (PLZ 12529)
+- Potsdam → 12054000 Potsdam (PLZ 14469)
+- Teltow → 12069616 Teltow (PLZ 14513)
+- Kleinmachnow → 12069304 Kleinmachnow (PLZ 14532)
+- Werder (Havel) → 12069656 Werder (Havel) (PLZ 14542)
+- Beelitz → 12069017 Beelitz (PLZ 14547)
+- Schwielowsee → 12069590 Schwielowsee (PLZ 14548)
+- Groß Kreutz (Havel) → 12069249 Groß Kreutz (Havel) (PLZ 14550)
+- Michendorf → 12069397 Michendorf (PLZ 14552)
+- Seddiner See → 12069596 Seddiner See (PLZ 14554)
+- Nuthetal → 12069454 Nuthetal (PLZ 14558)
+- Falkensee → 12063080 Falkensee (PLZ 14612)
+- Schönwalde-Glien → 12063273 Schönwalde-Glien (PLZ 14621)
+- Dallgow-Döberitz → 12063056 Dallgow-Döberitz (PLZ 14624)
+- Nauen → 12063208 Nauen (PLZ 14641)
+- Brieselang → 12063036 Brieselang (PLZ 14656)
+

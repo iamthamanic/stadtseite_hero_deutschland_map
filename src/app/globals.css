@@ -74,6 +74,44 @@ body {
   }
 }
 
+/* Ortsschild — continuous sine-like hover, no dwell at the peaks.
+   Transform-only on the outer node; drop-shadow lives on the static child. */
+.city-ortsschild-float {
+  animation: city-ortsschild-float 1.35s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+@keyframes city-ortsschild-float {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  12.5% {
+    transform: translate3d(0, -1.5px, 0);
+  }
+  25% {
+    transform: translate3d(0, -2.8px, 0);
+  }
+  37.5% {
+    transform: translate3d(0, -3.7px, 0);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0);
+  }
+  62.5% {
+    transform: translate3d(0, -3.7px, 0);
+  }
+  75% {
+    transform: translate3d(0, -2.8px, 0);
+  }
+  87.5% {
+    transform: translate3d(0, -1.5px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .map-pin-radar__ring {
     animation: none;
@@ -81,6 +119,9 @@ body {
     transform: scale(2);
   }
   .map-pin-body {
+    animation: none;
+  }
+  .city-ortsschild-float {
     animation: none;
   }
 }
