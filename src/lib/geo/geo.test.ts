@@ -9,6 +9,7 @@ import {
   CityHeroGeoError,
   resolveCityGeo,
 } from "./resolveCityGeo";
+import { lookupInData } from "./lookupDemoPostcode";
 import {
   getMapProjection,
   projectLocation,
@@ -36,6 +37,38 @@ const points = {
   },
 };
 
+describe("lookupInData", () => {
+  it("resolves Berlin Mitte sync", () => {
+    const hit = lookupInData(
+      {
+        "10115": [
+          52.53,
+          13.38,
+          "Berlin",
+          "11000000",
+          "/assets/city-crests/11000000.svg",
+        ],
+      },
+      "10115",
+    );
+    expect(hit.ok).toBe(true);
+    if (!hit.ok) return;
+    expect(hit.cityName).toBe("Berlin");
+    expect(hit.lat).toBeGreaterThan(52);
+    expect(hit.lng).toBeGreaterThan(13);
+  });
+
+  it("rejects invalid and unknown PLZ", () => {
+    const invalid = lookupInData({}, "12");
+    expect(invalid.ok).toBe(false);
+    if (!invalid.ok) expect(invalid.error).toBe("invalid_plz");
+
+    const missing = lookupInData({}, "00000");
+    expect(missing.ok).toBe(false);
+    if (!missing.ok) expect(missing.error).toBe("not_found");
+  });
+});
+
 describe("clampVisualSettings", () => {
   it("clamps opacity and rejects unknown preset", () => {
     const v = clampVisualSettings({
@@ -46,6 +79,16 @@ describe("clampVisualSettings", () => {
     expect(v.visual_preset).toBe("default");
     expect(v.map_opacity).toBe(100);
     expect(v.image_opacity).toBe(0);
+  });
+
+  it("accepts city_label_style ortsschild and falls back on unknown", () => {
+    expect(
+      clampVisualSettings({ city_label_style: "ortsschild" }).city_label_style,
+    ).toBe("ortsschild");
+    expect(
+      clampVisualSettings({ city_label_style: "neon" }).city_label_style,
+    ).toBe("plain");
+    expect(clampVisualSettings({}).city_label_style).toBe("plain");
   });
 });
 
@@ -59,6 +102,23 @@ describe("resolveCityGeo", () => {
     });
     expect(r.latitude).toBe(52.52);
     expect(r.status).toBe("resolved");
+  });
+
+  it("matches city names ignoring Destatis suffixes", () => {
+    const r = resolveCityGeo({
+      cityName: "Berlin",
+      cities: {
+        "11000000": {
+          ags: "11000000",
+          name: "Berlin, Stadt",
+          stateCode: "11",
+          primaryPostcode: "10178",
+        },
+      },
+      postcodePoints: points,
+    });
+    expect(r.ags).toBe("11000000");
+    expect(r.postcode).toBe("10178");
   });
 
   it("honors manual override", () => {

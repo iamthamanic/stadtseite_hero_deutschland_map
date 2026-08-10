@@ -62,10 +62,9 @@ export function HeroPhotoLayer({ visual, photoUrl, isMobile = false }: Props) {
   // solidUntil tinted the still-sharp street behind the headline blue.
   const washStart = stop(fadeStart + 8);
 
-  // Nudge photo down so the Halteverbot sign sits clear of the site header.
-  // Header already covers the top ~78px; only a small extra sky gap is needed.
-  // Any seam above the image uses the photo's sky tone (not grey/navy).
-  const shiftPx = Math.max(20, Math.round(28 + (posY - 50) * 0.85));
+  // Keep object-cover full-bleed: never scale below 1 (that letterboxes navy).
+  // Soft vertical nudge via CMS `image_position_y` (50 ≈ ~28px down).
+  const shiftPx = Math.max(0, Math.round(28 + (posY - 50) * 0.85));
   const coverScale = Math.max(scale, 1);
 
   const framing = {
@@ -96,6 +95,8 @@ export function HeroPhotoLayer({ visual, photoUrl, isMobile = false }: Props) {
         src={photoUrl}
         alt=""
         className="absolute left-0 w-full object-cover"
+        decoding="async"
+        fetchPriority="low"
         style={{
           ...framing,
           transform: `translateY(${shiftPx}px) scale(${coverScale * 1.06})`,
@@ -109,6 +110,8 @@ export function HeroPhotoLayer({ visual, photoUrl, isMobile = false }: Props) {
         src={photoUrl}
         alt=""
         className="absolute left-0 w-full object-cover"
+        decoding="async"
+        fetchPriority="high"
         style={{
           ...framing,
           transform: `translateY(${shiftPx}px) scale(${coverScale})`,

@@ -2,6 +2,7 @@
  * Resolve city geography for Storyblok/page generator — never guesses coordinates.
  * Location: src/lib/geo/resolveCityGeo.ts
  */
+import { normalizeCityName } from "./normalizeCityName";
 import type {
   CityAssetRecord,
   CityRecord,
@@ -127,8 +128,9 @@ export function resolveCityGeo(input: ResolveCityGeoInput): ResolvedCityGeo {
       });
     }
   } else {
+    const needle = normalizeCityName(input.cityName);
     const matches = Object.values(input.cities).filter(
-      (c) => c.name.toLowerCase() === input.cityName.toLowerCase(),
+      (c) => normalizeCityName(c.name) === needle,
     );
     if (matches.length === 0) {
       throw new CityHeroGeoError("CITY_NOT_FOUND", {

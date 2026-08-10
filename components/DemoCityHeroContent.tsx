@@ -1,39 +1,35 @@
 /**
- * Demo host shell: production navbar + hero copy + order form.
- * Fits one viewport (100dvh) — no hero scrolling.
+ * Demo host shell: production SiteHeader + hero copy + PriceForm.
+ * These are NOT part of the Storyblok `city_hero_map_visual` block — only scaffolding
+ * so we can judge the visual behind real host chrome (PRD §5.3).
  * Location: components/DemoCityHeroContent.tsx
  */
 "use client";
 
-import { DemoSiteHeader } from "@components/DemoSiteHeader";
-import { DemoOrderForm } from "@components/DemoOrderForm";
+import { SiteHeader } from "@components/site-header/SiteHeader";
+import { PriceForm } from "@components/price-form/PriceForm";
+import { DemoGoogleBadge } from "@components/DemoGoogleBadge";
 
-const CORAL = "#f06a4d";
+const CORAL = "#FF543F";
 
 type Props = {
   cityName: string;
-  /** City name currently on the map pin */
-  pinCityName?: string;
   /** Current / primary postcode shown in the form */
   primaryPostcode: string;
-  /** Postcode that the map pin currently uses (may differ while typing) */
-  pinPostcode?: string;
   plzStatus?: "ok" | "missing" | "typing";
   onPlzChange?: (plz: string) => void;
 };
 
 export function DemoCityHeroContent({
   cityName,
-  pinCityName,
   primaryPostcode,
-  pinPostcode,
   plzStatus = "ok",
   onPlzChange,
 }: Props) {
   return (
-    <div className="flex h-full min-h-0 flex-col">
-      <div className="shrink-0">
-        <DemoSiteHeader />
+    <div className="demo-city-shell flex h-full min-h-0 flex-col">
+      <div className="shrink-0 px-2 sm:px-4 lg:px-6">
+        <SiteHeader />
       </div>
 
       <div className="relative z-[2] flex min-h-0 flex-1 flex-col items-center justify-center overflow-hidden px-3 py-2 text-center">
@@ -59,27 +55,20 @@ export function DemoCityHeroContent({
           </span>
         </h1>
 
-        <div
-          className="mt-2 inline-flex items-center gap-2 rounded-full px-2.5 py-1 text-[12px] text-white shadow-sm sm:mt-3 sm:text-[13px]"
-          style={{ backgroundColor: "rgba(30, 41, 59, 0.82)" }}
-          aria-label="Google Bewertung 4,8 von 5"
-        >
-          <span className="font-bold text-[#8ab4f8]">G</span>
-          <span className="tracking-tight text-amber-400" aria-hidden="true">
-            ★★★★★
-          </span>
-          <span className="font-medium">4.8 / 5.0</span>
+        <div className="mt-2 sm:mt-3">
+          <DemoGoogleBadge />
         </div>
       </div>
 
-      <div className="relative z-[3] shrink-0 pb-2 pt-0 sm:pb-3">
-        <DemoOrderForm
-          cityName={cityName}
-          pinCityName={pinCityName}
-          primaryPostcode={primaryPostcode}
-          pinPostcode={pinPostcode}
+      <div className="relative z-[3] mx-auto w-full max-w-[1180px] shrink-0 px-3 pb-2 pt-0 sm:px-5 sm:pb-3">
+        <PriceForm
+          title="Jetzt hier Halteverbotzone für"
+          titleHighlight={cityName}
+          showBadges
+          buttonText="Jetzt bestellen"
+          postalCode={primaryPostcode}
+          onPostalCodeChange={onPlzChange}
           plzStatus={plzStatus}
-          onPlzChange={onPlzChange}
         />
       </div>
     </div>

@@ -18,6 +18,7 @@
     "geo:update": "tsx scripts/geo/update.ts",
     "geo:generate": "tsx scripts/geo/generate-all.ts",
     "geo:localities": "tsx scripts/geo/generate-plz-localities.ts",
+    "geo:demo-lookup": "tsx scripts/geo/generate-plz-demo-lookup.ts",
     "geo:crests": "tsx scripts/geo/fetch-city-crests.ts",
     "geo:crests:missing": "tsx scripts/geo/fetch-city-crests.ts --missing",
     "geo:crests:sync": "tsx scripts/geo/sync-crests-for-localities.ts",
@@ -25,6 +26,8 @@
     "geo:crests:enrich": "tsx scripts/geo/sync-crests-for-localities.ts --enrich-only",
     "geo:validate": "tsx scripts/geo/validate-geo-data.ts",
     "geo:report": "tsx scripts/geo/generate-geo-report.ts",
+    "geo:match": "tsx scripts/geo/match-city-names.ts",
+    "geo:sync-host": "tsx scripts/geo/sync-cities-to-host.ts",
     "geo:test": "vitest run src/features/city-hero-map src/lib/geo"
   },
   "dependencies": {

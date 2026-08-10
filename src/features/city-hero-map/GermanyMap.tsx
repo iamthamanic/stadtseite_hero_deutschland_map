@@ -12,13 +12,14 @@ import { mapStyles } from "./mapStyles";
 import { buildMapMesh } from "./mapMesh";
 import {
   loadGermanyMapGeometry,
+  peekGermanyMapGeometry,
   type GermanyMapGeometry,
 } from "./loadGermanyMapGeometry";
 import { CityLocationMarker } from "@/features/city-hero/CityLocationMarker";
 import {
   CityPinBillboard,
-  placeLabelBesidePin,
 } from "@/features/city-hero/CityPinBillboard";
+import { resolvePinLabelPlacement } from "@/features/city-hero/pinLabelPlacement";
 import type { CityHeroCity } from "@/features/city-hero/heroVisualTypes";
 import type { ClampedVisualSettings } from "@/lib/geo/clampVisual";
 
@@ -40,12 +41,19 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
   const uid = useId().replace(/:/g, "");
   const styles = mapStyles(visual);
   const mesh = useMemo(() => buildMapMesh(7), []);
-  const [geometry, setGeometry] = useState<GermanyMapGeometry | null>(null);
+  // Prefer cache filled by module-level / preload fetch — avoids empty first frame.
+  const [geometry, setGeometry] = useState<GermanyMapGeometry | null>(
+    () => peekGermanyMapGeometry(),
+  );
   const [loadError, setLoadError] = useState(false);
   const shellRef = useRef<HTMLDivElement>(null);
   const [pinScreen, setPinScreen] = useState<PinScreenPos | null>(null);
 
   useEffect(() => {
+    if (peekGermanyMapGeometry()) {
+      setGeometry(peekGermanyMapGeometry());
+      return;
+    }
     let cancelled = false;
     void loadGermanyMapGeometry()
       .then((geo) => {
@@ -202,12 +210,25 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
   }
 
   if (!geometry?.paths.length) {
+    // Keep the same footprint as the real map so the hero doesn't jump.
+    // Soft pulse = intentional loading, not a broken empty corner.
     return (
       <div
-        className="pointer-events-none absolute inset-x-0 top-[4.5rem] bottom-[8rem] sm:top-[5rem] sm:bottom-[8.5rem]"
+        className="pointer-events-none absolute bottom-auto right-2 top-[4.5rem] flex h-[38vh] items-center justify-end overflow-visible sm:bottom-[8rem] sm:top-[5.5rem] sm:h-auto lg:right-8"
         aria-hidden="true"
         data-germany-map="loading"
-      />
+        style={{ opacity: mapOpacity }}
+      >
+        <div
+          className="relative w-auto animate-pulse overflow-visible rounded-[28%] bg-[rgb(var(--hero-blue-bright-rgb)/0.18)]"
+          style={{
+            height: `${Math.min(100, 62 + (mapScale / 100) * 20)}%`,
+            maxHeight: isMobile ? "min(250px, 32vh)" : "min(1100px, 110vh)",
+            aspectRatio: `${MAP_VIEWBOX.width} / ${MAP_VIEWBOX.height}`,
+            maxWidth: isMobile ? "min(165px, 44vw)" : "min(960px, 70vw)",
+          }}
+        />
+      </div>
     );
   }
 
@@ -226,6 +247,7 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
       <div
         className="relative w-auto overflow-visible"
         style={{
+          animation: "city-hero-map-fade-in 280ms ease-out",
           // Tilt must not touch the layout box. aspectRatio derives the width
           // from this height, so dividing it by stretchY (the old behaviour)
           // shrank the map horizontally too — and scaleY only ever gives the
@@ -437,7 +459,7 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
       {marker && pinScreen && typeof document !== "undefined"
         ? createPortal(
             (() => {
-              const beside = placeLabelBesidePin(
+              const placement = resolvePinLabelPlacement(
                 city.latitude,
                 city.longitude,
               );
@@ -454,19 +476,24 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
                 pinScreen.top,
                 HEADER_SAFE_PX + pinHeightPx,
               );
+              // Anchor the pin tip on the geo point:
+              // - left/above: tip is the bottom of the billboard stack
+              // - below: tip is the bottom of the pin only (label hangs under)
+              const transform =
+                placement === "left"
+                  ? `translate(calc(-100% + ${pinHalfPx}px), -100%)`
+                  : placement === "below"
+                    ? `translate(-50%, -${pinHeightPx}px)`
+                    : "translate(-50%, -100%)";
               return (
                 <div
                   data-city-marker-billboard-host="true"
-                  data-city-pin-placement={beside ? "left" : "above"}
+                  data-city-pin-placement={placement}
                   style={{
                     position: "fixed",
                     left: pinScreen.left,
                     top: topPx,
-                    // Beside: keep pin tip on the point, label extends left.
-                    // Above: center the stack over the tip.
-                    transform: beside
-                      ? `translate(calc(-100% + ${pinHalfPx}px), -100%)`
-                      : "translate(-50%, -100%)",
+                    transform,
                     pointerEvents: "none",
                     zIndex: 40,
                   }}
@@ -480,6 +507,7 @@ export function GermanyMap({ city, visual, isMobile = false }: Props) {
                     pinStroke={styles.pinStroke}
                     showLabel={visual.show_city_label}
                     showCrest={visual.show_city_crest}
+                    labelStyle={visual.city_label_style}
                   />
                 </div>
               );

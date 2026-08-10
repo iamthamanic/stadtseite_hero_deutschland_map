@@ -46,6 +46,11 @@ function buildFromGeo(geo: GeneratedMap): GermanyMapGeometry {
   };
 }
 
+/** Sync peek — used so the first paint can skip the empty loading shell. */
+export function peekGermanyMapGeometry(): GermanyMapGeometry | null {
+  return cached;
+}
+
 /**
  * Fetch `/data/germany-map.generated.json` once; reuse for all map mounts.
  */
@@ -66,4 +71,13 @@ export function loadGermanyMapGeometry(): Promise<GermanyMapGeometry> {
     });
 
   return inflight;
+}
+
+// Start download as soon as this module is evaluated (parallel to React hydration).
+// Combined with the page `<link rel="preload">`, this usually fills the cache
+// before GermanyMap's first paint — avoiding a blank map slot.
+if (typeof window !== "undefined") {
+  void loadGermanyMapGeometry().catch(() => {
+    /* GermanyMap handles failure via useEffect */
+  });
 }

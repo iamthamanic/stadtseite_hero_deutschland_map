@@ -200,9 +200,6 @@ test.describe("city-hero-map-v1", () => {
     const plz = page.getByPlaceholder(/^PLZ$/i);
     await expect(plz).toHaveValue("10178");
     await plz.fill("80331");
-    await expect(page.getByText(/Pin: München/i)).toBeVisible({
-      timeout: 10_000,
-    });
     await expect(page.locator("[data-city-pin-label]")).toHaveAttribute(
       "data-city-pin-label",
       "München",
@@ -218,9 +215,6 @@ test.describe("city-hero-map-v1", () => {
     await waitForMap(page);
     const plz = page.getByPlaceholder(/^PLZ$/i);
     await plz.fill("10115");
-    await expect(page.getByText(/Pin: Berlin/i)).toBeVisible({
-      timeout: 10_000,
-    });
     await expect(page.locator("[data-city-pin-label]")).toHaveAttribute(
       "data-city-pin-label",
       "Berlin",

@@ -11,18 +11,21 @@ import {
 import { generateMapGeometry } from "./generate-map-geometry";
 import { generateGoldenPostcodePoints } from "./generate-postcode-points";
 import { generatePlzLocalities } from "./generate-plz-localities";
+import { generatePlzDemoLookup } from "./generate-plz-demo-lookup";
 import { syncCrestsForLocalities } from "./sync-crests-for-localities";
 
 async function main(): Promise<void> {
   downloadDestatis();
   await downloadBkg();
-  generateCityIndex();
   generateCityAssets();
   generateMapGeometry();
+  // Postcode points first — city index remaps Destatis Sitz-PLZ against them.
   await generateGoldenPostcodePoints();
+  generateCityIndex();
   generatePlzLocalities();
   // Re-attach AGS + crest index from Wikidata cache / local files (no Commons download).
   await syncCrestsForLocalities({ enrichOnly: true, svgOnly: true });
+  generatePlzDemoLookup();
   console.log("geo:generate complete");
 }
 

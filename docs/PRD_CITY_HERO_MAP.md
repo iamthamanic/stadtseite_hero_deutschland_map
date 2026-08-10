@@ -701,7 +701,7 @@ no crest
 The visual block should be called:
 
 ```text
-city_hero_visual
+city_hero_map_visual
 ```
 
 Storyblok supports reusable blocks and standard field types such as assets and booleans, so V1 does not require a custom Field Plugin.
@@ -1734,7 +1734,7 @@ A scheduled data update creates a reviewable diff rather than directly changing 
 
 ### Phase 3 — Storyblok
 
-1. Create `city_hero_visual` schema.
+1. Create `city_hero_map_visual` schema.
 2. Wire global default visual.
 3. Wire per-city overrides.
 4. Add geography fields to city-page model.

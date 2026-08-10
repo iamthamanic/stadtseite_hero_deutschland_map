@@ -13,7 +13,7 @@ Wiederverwendbarer, deterministischer City-Hero für halteverbot123.de-Stadtseit
 
 - Feature-/Komponenten-Repo für `CityHeroVisual` + Geo-Datenpipeline
 - Precomputed municipality (AGS → primary PLZ) und PLZ → Marker-Koordinaten
-- Storyblok-Block `city_hero_visual` (Präsentation, nicht Geografie)
+- Storyblok-Block `city_hero_map_visual` (Präsentation, nicht Geografie)
 
 ### Was dieses Repo **nicht** ist
 
@@ -28,7 +28,7 @@ Wiederverwendbarer, deterministischer City-Hero für halteverbot123.de-Stadtseit
 | Bereich | Technologie | Notiz |
 |---------|-------------|-------|
 | Frontend | React 19.2.0 (+ Next.js App Router vorgesehen) | Meta-Framework laut PRD noch nicht fest; Team-Default: Next.js |
-| CMS | Storyblok | Block `city_hero_visual`; Visual Editor kompatibel halten |
+| CMS | Storyblok | Block `city_hero_map_visual`; Visual Editor kompatibel halten |
 | Geo libs | `d3-geo`, `topojson-client`, `polylabel` | Build-time / offline; kein `react-simple-maps` in V1 |
 | Styling | Tailwind CSS + DaisyUI | Bestehende Site-Patterns respektieren |
 | Tests | Unit (Vitest/Jest) + visuelle Regression (Playwright via @verify-ui) | Golden-Location-Tests laut PRD |
