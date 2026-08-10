@@ -34,6 +34,15 @@ body {
   font-family: var(--font-source-sans), "Source Sans 3", system-ui, sans-serif;
 }
 
+@keyframes city-hero-map-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 /* Pin signal waves — calm, slow ripple from tip */
 .map-pin-radar__ring {
   transform-box: fill-box;
