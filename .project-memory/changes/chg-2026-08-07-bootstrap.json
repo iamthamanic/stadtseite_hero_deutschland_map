@@ -1,0 +1,48 @@
+{
+  "id": "chg-2026-08-07-bootstrap",
+  "date": "2026-08-07",
+  "type": "chore",
+  "status": "applied",
+  "title": {
+    "de": "Project-Setup Bootstrap",
+    "en": "Project-setup bootstrap"
+  },
+  "summary": {
+    "de": "Leeres Repo mit PRD, AGENTS, README, .qa/, Styleguide und Living Docs initialisiert. Kein Feature-Code.",
+    "en": "Empty repo initialized with PRD, AGENTS, README, .qa/, styleguide, and living docs. No feature code."
+  },
+  "user_impact": {
+    "de": ["Noch keine sichtbare Produktänderung"],
+    "en": ["No user-visible product change yet"]
+  },
+  "developer_impact": {
+    "de": [
+      "QA-Pipeline bereit für @pingpong-solution / @implement",
+      "PRD und Edge-Cases für City Hero hinterlegt"
+    ],
+    "en": [
+      "QA pipeline ready for @pingpong-solution / @implement",
+      "PRD and edge cases for City Hero recorded"
+    ]
+  },
+  "operational_impact": {
+    "de": ["Git-Repo initialisiert; noch kein Remote/Pages"],
+    "en": ["Git repo initialized; no remote/Pages yet"]
+  },
+  "git": {
+    "base": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+    "head": "uncommitted",
+    "branch": "main",
+    "pull_request": null
+  },
+  "packages": ["."],
+  "affected_features": ["city-hero-visual", "geo-data-pipeline"],
+  "affected_components": ["docs", ".qa", "AGENTS.md"],
+  "breaking_changes": [],
+  "migration_required": false,
+  "security_relevant": false,
+  "evidence": [],
+  "screenshots": [],
+  "confidence": 0.7,
+  "review_status": "needs-review"
+}

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   height="657.57001"
+   width="607.82605"
+   version="1.1"
+   id="svg6125"
+   sodipodi:docname="DEU_Bad_Heilbrunn_COA.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata
+     id="metadata6131">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6129" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1046"
+     id="namedview6127"
+     showgrid="false"
+     inkscape:zoom="1.2059553"
+     inkscape:cx="303.91304"
+     inkscape:cy="328.78501"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6125"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <path
+     d="M 601.91304,5.5 H 5.9130376 l 28.7000004,396 c 10.188,141.211 127.722002,250.57 269.300002,250.57 141.578,0 259.112,-109.359 269.3,-250.57 z"
+     id="path6121"
+     style="fill:#ed1c24;fill-opacity:1;stroke:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none"
+     inkscape:connector-curvature="0" />
+  <path
+     d="M 38.913038,446.5 H 568.91304 c -29.995,135.648 -147.085,203.636 -265,205.57 C 185.99804,654.004 75.452038,581.813 38.913038,446.5 Z"
+     id="path6105"
+     style="fill:#0066b3;fill-opacity:1"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#ffffff"
+     inkscape:connector-curvature="0"
+     id="path6107"
+     d="m 173.05304,446.652 86.34,0.171 19.57,92.029 -91.48,-25.378 z m 177.82,26.948 91.48,25.378 19.571,90.628 -91.48,-25.377 z m 80.4,-25.928 85.889,-0.518 16.322,77.104 -91.13,-25.28 z" />
+  <path
+     style="fill:#ffffff"
+     inkscape:connector-curvature="0"
+     id="path6109"
+     d="m 350.87304,473.6 -5.692,-26.358 -85.788,0.981 z m -71.91,65.252 91.481,25.377 15.938,73.805 -38.332,5.983 -49.331,-13.685 z m -182.960002,-50.755 91.480002,25.377 19.755,91.48 -85.679,-23.768 -8.133,-12.408 z m 111.235002,116.857 91.48,25.378 4.547,21.051 -89.16,-14.628 z M 87.165038,447.17 l 8.838,40.927 -45.474,-12.615 -8.852,-28.982 z" />
+  <path
+     style="fill:#ffffff;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"
+     inkscape:connector-curvature="0"
+     id="path6113"
+     d="m 311.81804,340.7 c 6.191,-78.848 3.216,-160.385 32.77,-232.603 7.779,-19.01 16.718,-16.886 20.33,-1.984 19.09,78.753 23.34,155.938 26.685,232.393 30.81,-1.903 58.306,-5.795 82.504,-11.666 -10.871,-86.051 -27.344,-170.81 -66.048,-247.008 -14.154,-27.866 -42.135,-36.84 -66.943,-26.281 -6.057,-17.866 -20.528,-25.051 -37.203,-25.051 -16.675,0 -31.146,7.185 -37.203,25.05 -24.808,-10.559 -52.79,-1.584 -66.943,26.282 -38.705,76.198 -55.177,160.957 -66.048,247.008 24.198,5.87 51.694,9.763 82.504,11.666 3.344,-76.455 7.595,-153.64 26.685,-232.393 3.612,-14.902 12.551,-17.026 20.33,1.984 29.554,72.218 26.579,153.755 32.77,232.604 z" />
+  <path
+     style="fill:#ffffff;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"
+     inkscape:connector-curvature="0"
+     id="path6115"
+     d="m 71.913038,310.5 c 37.259002,52.03 97.918002,83.364 158.000002,105 v 10 h 148 v -10 c 60.082,-21.636 120.741,-52.97 158,-105 -65.055,21.05 -140.486,29.8 -232,29.8 -91.514,0 -166.945,-8.75 -232.000002,-29.8 z" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"
+     inkscape:connector-curvature="0"
+     id="path6117"
+     d="m 368.67804,402.082 c 8.2,-0.604 16.162,-0.968 25.246,-2.455 m -10.52,-10.87 c 11.405,-0.344 21.38,0.17 37.168,-2.805 m -32.61,-9.817 c 15.696,-0.785 30.666,-1.28 50.843,-3.857 m -40.674,-11.922 c 1.174,2.477 61.359,-4.117 63.115,-6.312 m -55.4,-8.765 c 25.244,-0.934 53.183,-4.562 83.1,-10.169 m -321.183,12.272 c -13.425,-1.174 -23.186,-3.57 -34.012,-5.61 m 45.232,15.779 c -10.431,-0.117 -14.635,-0.234 -21.74,-0.35 m 39.622,15.427 c -8.141,0.575 -13.082,0.349 -17.531,0 m 40.323,14.376 c -8.61,0.156 -16.267,0.332 -24.194,-0.701 m 41.024,15.428 c -5.085,0.585 -10.03,0.375 -14.726,0.35 m 8.152,13.419 h 148 m -74,-338.808 V 28.519 m 0,311.481 V 163.5 m 19.388,-112.755 c -7.756,15.852 -14.434,35.3 -19.388,60.491 m 37.203,-57.685 c -18.101,16.755 -27.245,58.589 -36.203,100.949 m 58.78,-52.734 c -3.906,-13.621 -11.598,-30.884 -27.926,-20.19 -10.453,6.846 -27.147,64.458 -31.854,83.123 m 48.206,-82.519 c -22.348,17.85 -33.64,59.04 -48.206,93.32 m 54.063,-107.073 c 27.986,34.181 42.714,114.159 52.067,188.928 m -13.885,-132.895 c 13.926,35.248 29.515,108.817 37.687,171.076 m 27.769,32.319 c -17.05,-96.117 -33.25,-191.606 -80.332,-260.42 m -96.757,-16.691 c 7.756,15.852 14.434,35.3 19.388,60.491 m -37.203,-57.685 c 18.101,16.756 27.245,58.59 36.203,100.95 m -58.78,-52.734 c 4.897,-16.596 11.598,-30.884 27.926,-20.19 10.453,6.846 27.147,64.458 31.854,83.123 m -48.206,-82.519 c 22.348,17.85 33.64,59.04 48.206,93.32 m -54.063,-107.073 c -27.986,34.181 -42.714,114.159 -52.067,188.928 m 13.885,-132.894 c -13.926,35.248 -29.515,108.817 -37.687,171.076 m -27.768,32.319 c 17.05,-96.117 33.25,-191.606 80.332,-260.42" />
+  <path
+     d="M 41.677038,446.5 H 567.51304 m -480.348002,0.67 26.261002,121.608 m 59.628,-122.126 41.064,190.158 m 303.044,-189.656 15.518,71.86 m -101.407,-71.342 32.457,150.301 m -118.55,-150.73 41.2,190.79 m -127.405,-191.747 44.29,205.098 m -182.918,-70.534 237.543,65.896 m -99.209,-198.72 275.591,76.45 M 50.106038,475.365 472.27104,592.478"
+     id="path6123"
+     inkscape:connector-curvature="0"
+     style="fill:none;stroke:#000000;stroke-width:5" />
+  <path
+     inkscape:connector-curvature="0"
+     d="M 601.91304,5.5 H 5.9130368 l 28.7000012,396 c 10.188,141.211 127.722002,250.57 269.300002,250.57 141.578,0 259.112,-109.359 269.3,-250.57 z"
+     id="path6121-5"
+     style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:11;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+</svg>

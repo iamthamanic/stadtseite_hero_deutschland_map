@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "features": [
+    {
+      "id": "city-hero-visual",
+      "title": {
+        "de": "City Hero Visual",
+        "en": "City Hero Visual"
+      },
+      "summary": {
+        "de": "Geschichtete Hero-Visual: Foto links, ruhige Content-Zone, SVG-Karte mit Marker rechts; Storyblok steuert Optik.",
+        "en": "Layered hero visual: photo left, calm content zone, SVG map with marker right; Storyblok controls look."
+      },
+      "status": "planned",
+      "packages": [
+        "."
+      ],
+      "paths": [
+        "src/features/city-hero/",
+        "src/features/city-hero-map/"
+      ],
+      "user_impact": {
+        "de": [
+          "Konsistenter Premium-Hero auf Stadtseiten"
+        ],
+        "en": [
+          "Consistent premium hero on city pages"
+        ]
+      },
+      "related_changes": [
+        "chg-2026-08-07-bootstrap"
+      ],
+      "review_status": "needs-review",
+      "confidence": 0.5,
+      "locked": false
+    },
+    {
+      "id": "geo-data-pipeline",
+      "title": {
+        "de": "Geo-Datenpipeline",
+        "en": "Geo data pipeline"
+      },
+      "summary": {
+        "de": "Offline-Generierung: Destatis GV-ISys, yetzt/postleitzahlen + polylabel, BKG VG250; monatlicher Review-PR.",
+        "en": "Offline generation: Destatis GV-ISys, yetzt/postleitzahlen + polylabel, BKG VG250; monthly review PR."
+      },
+      "status": "planned",
+      "packages": [
+        "."
+      ],
+      "paths": [
+        "src/scripts/geo/",
+        "src/data/generated/"
+      ],
+      "user_impact": {
+        "de": [
+          "Deterministische Marker ohne Runtime-Map-APIs"
+        ],
+        "en": [
+          "Deterministic markers without runtime map APIs"
+        ]
+      },
+      "related_changes": [
+        "chg-2026-08-07-bootstrap"
+      ],
+      "review_status": "needs-review",
+      "confidence": 0.5,
+      "locked": false
+    }
+  ]
+}

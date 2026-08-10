@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 491 584" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:RDF>
+<cc:Work rdf:about="">
+<dc:format>image/svg+xml</dc:format>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+</cc:Work>
+</rdf:RDF>
+</metadata>
+<g transform="translate(3.5,13.5)">
+<path d="m479.5-5.5v349c0 150-115 219-237.5 219s-237.5-69-237.5-219v-349z" fill="#fff" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+<g fill="#da121a" stroke="#000" stroke-linejoin="round">
+<g transform="rotate(-45 242.09 261.96)">
+<path d="m252 164 7 31-7 31h-20l-7-31 7-31z"/>
+<path d="m252 298 7 31-7 31h-20l-7-31 7-31z"/>
+</g>
+<g transform="rotate(225 242.04 262.01)">
+<path d="m252 164 7 31-7 31h-20l-7-31 7-31z"/>
+<path d="m252 298 7 31-7 31h-20l-7-31 7-31z"/>
+</g>
+</g>
+<path d="m242 117.74c-79.446 0-144 64.554-144 144s64.554 144 144 144 144-64.554 144-144-64.554-144-144-144zm0 14c71.88 0 130 58.12 130 130s-58.12 130-130 130-130-58.12-130-130 58.12-130 130-130z" color="#000000" fill="#da121a" stroke="#000" stroke-linejoin="round" style="-inkscape-stroke:none"/>
+<path d="m242.04 152.5c-60.359 0-109.44 49.08-109.44 109.44 0 60.359 49.08 109.44 109.44 109.44 60.359 0 109.44-49.082 109.44-109.44 0-60.359-49.082-109.44-109.44-109.44zm0 14c52.793 0 95.441 42.647 95.441 95.439s-42.648 95.441-95.441 95.441-95.439-42.648-95.439-95.441 42.647-95.439 95.439-95.439z" color="#000000" fill="#da121a" stroke="#000" stroke-linejoin="round" style="-inkscape-stroke:none"/>
+<g transform="matrix(.31919 0 0 .31919 164.74 178.46)" stroke-width="37.596">
+<path d="m242.04 140.7c-66.735 0-121.24 54.501-121.24 121.24 0 66.735 54.501 121.24 121.24 121.24 66.735 0 121.24-54.503 121.24-121.24 0-66.735-54.503-121.24-121.24-121.24zm0 37.596c46.417 0 83.643 37.224 83.643 83.641 0 46.417-37.226 83.643-83.643 83.643-46.417 0-83.641-37.226-83.641-83.643 0-46.417 37.224-83.641 83.641-83.641z" color="#000000" fill="#da121a" stroke="#000" stroke-linejoin="round" stroke-width="3.133"/>
+</g>
+<circle cx="242" cy="262" r="12" fill="#da121a" stroke="#000" stroke-linejoin="round"/>
+</g>
+</svg>

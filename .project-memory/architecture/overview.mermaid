@@ -1,0 +1,27 @@
+flowchart TB
+  subgraph sources [Source Data offline]
+    Destatis[Destatis GV-ISys]
+    PLZ[yetzt/postleitzahlen]
+    BKG[BKG VG250]
+  end
+  subgraph generated [Generated Assets]
+    Cities[cities.generated.json]
+    Points[postcode-points.generated.json]
+    MapGeo[germany-map.generated.json]
+  end
+  subgraph runtime [Runtime React]
+    Visual[CityHeroVisual]
+    Photo[HeroPhotoLayer]
+    Map[GermanyMap + Marker]
+    Host[Existing H1 / Form / Nav]
+  end
+  Destatis --> Cities
+  PLZ --> Points
+  BKG --> MapGeo
+  Cities --> Storyblok[Storyblok city story]
+  Points --> Storyblok
+  Storyblok --> Visual
+  Photo --> Visual
+  MapGeo --> Map
+  Map --> Visual
+  Visual --> Host

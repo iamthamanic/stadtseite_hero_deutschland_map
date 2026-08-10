@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-08-07",
+  "phase": "project-setup",
+  "summary": {
+    "de": "Repo-Gerüst und PRD vorhanden; App-/Geo-Code noch nicht implementiert.",
+    "en": "Repo scaffolding and PRD present; app/geo code not implemented yet."
+  },
+  "capabilities": {
+    "de": [
+      "PRD und QA-Pipeline-Scaffold",
+      "AGENTS.md / Styleguide / edge-cases"
+    ],
+    "en": [
+      "PRD and QA pipeline scaffold",
+      "AGENTS.md / styleguide / edge-cases"
+    ]
+  },
+  "known_gaps": {
+    "de": [
+      "Next.js/React-App noch nicht gebootstrappt",
+      "Geo-Datenpipeline fehlt",
+      "CityHeroVisual-Komponenten fehlen"
+    ],
+    "en": [
+      "Next.js/React app not bootstrapped",
+      "Geo data pipeline missing",
+      "CityHeroVisual components missing"
+    ]
+  },
+  "review_status": "needs-review",
+  "confidence": 0.6
+}

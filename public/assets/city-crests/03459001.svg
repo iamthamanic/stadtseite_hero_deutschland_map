@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 476 601" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:RDF>
+<cc:Work rdf:about="">
+<dc:format>image/svg+xml</dc:format>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+</cc:Work>
+</rdf:RDF>
+</metadata>
+<g transform="translate(-4,12)" stroke-linecap="round" stroke-linejoin="round">
+<path d="m475.5-7.5v347c0 150-111 245-233.5 245s-233.5-95-233.5-245v-347z" fill="#fff" stroke="#000" stroke-width="8"/>
+<path d="m407.09 256.38-104.61 90.264 100.44 93.667-130.21-41.737-33.74 138.14-27.578-138.85-133.24 45.693 100.68-98.352-95.466-89.587 130.23 39.726 30.726-134.36 33.607 135.11z" fill="#da121a" stroke="#000" stroke-width="5"/>
+<rect x="8.5" y="-7.5" width="467" height="141.85" fill="#da121a" stroke="#000" stroke-width="5"/>
+<path d="m8.5 62.318 64.5 68.201 56.569-62.446 56.569 62.446 56.863-62.446 56.569 62.446 56.569-62.446 56.569 62.446 62.794-69.319v-68.434l-62.794 67.501-56.569-62.446-56.569 62.446-56.569-62.446-56.716 62.609-56.716-62.609-56.569 62.446-64.5-67.667v69.718" fill="#fff" stroke="#000500" stroke-width="5"/>
+<path d="m475.5-7.5v347c0 150-111 245-233.5 245s-233.5-95-233.5-245v-347z" fill="none" stroke="#000" stroke-width="8"/>
+</g>
+</svg>

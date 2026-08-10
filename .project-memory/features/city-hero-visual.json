@@ -1,0 +1,22 @@
+{
+  "id": "city-hero-visual",
+  "title": {
+    "de": "City Hero Visual",
+    "en": "City Hero Visual"
+  },
+  "summary": {
+    "de": "Geschichtete Hero-Visual: Foto links, ruhige Content-Zone, SVG-Karte mit Marker rechts; Storyblok steuert Optik.",
+    "en": "Layered hero visual: photo left, calm content zone, SVG map with marker right; Storyblok controls look."
+  },
+  "status": "planned",
+  "packages": ["."],
+  "paths": ["src/features/city-hero/", "src/features/city-hero-map/"],
+  "user_impact": {
+    "de": ["Konsistenter Premium-Hero auf Stadtseiten"],
+    "en": ["Consistent premium hero on city pages"]
+  },
+  "related_changes": ["chg-2026-08-07-bootstrap"],
+  "review_status": "needs-review",
+  "confidence": 0.5,
+  "locked": false
+}

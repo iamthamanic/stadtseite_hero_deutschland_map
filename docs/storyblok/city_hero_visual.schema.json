@@ -1,0 +1,75 @@
+/**
+ * Storyblok component schema for city_hero_visual (Management API import / docs).
+ * Location: docs/storyblok/city_hero_visual.schema.json
+ *
+ * Response structure (blok): numeric/boolean art-direction fields only —
+ * no geography. See docs/PRD.md §18.
+ */
+{
+  "name": "city_hero_visual",
+  "display_name": "City Hero Visual",
+  "is_root": false,
+  "is_nestable": true,
+  "component_group_name": "Hero",
+  "schema": {
+    "visual_preset": {
+      "type": "option",
+      "options": [
+        { "name": "default", "value": "default" },
+        { "name": "photo_focus", "value": "photo_focus" },
+        { "name": "map_focus", "value": "map_focus" },
+        { "name": "subtle", "value": "subtle" },
+        { "name": "custom", "value": "custom" }
+      ],
+      "default_value": "default"
+    },
+    "enable_custom_settings": { "type": "boolean", "default_value": false },
+    "background_tone": {
+      "type": "option",
+      "options": [
+        { "name": "light_blue", "value": "light_blue" },
+        { "name": "neutral", "value": "neutral" }
+      ],
+      "default_value": "light_blue"
+    },
+    "desktop_show_photo": { "type": "boolean", "default_value": true },
+    "desktop_show_map": { "type": "boolean", "default_value": true },
+    "mobile_show_photo": { "type": "boolean", "default_value": false },
+    "mobile_show_map": { "type": "boolean", "default_value": true },
+    "left_image": { "type": "asset" },
+    "image_position_x": { "type": "number", "default_value": 50 },
+    "image_position_y": { "type": "number", "default_value": 50 },
+    "image_scale": { "type": "number", "default_value": 100 },
+    "image_width": { "type": "number", "default_value": 38 },
+    "image_opacity": { "type": "number", "default_value": 100 },
+    "image_fade_start": { "type": "number", "default_value": 55 },
+    "image_fade_strength": { "type": "number", "default_value": 100 },
+    "image_fade_top": { "type": "number", "default_value": 0 },
+    "image_fade_bottom": { "type": "number", "default_value": 0 },
+    "map_position_x": { "type": "number", "default_value": 75 },
+    "map_position_y": { "type": "number", "default_value": 45 },
+    "map_scale": { "type": "number", "default_value": 100 },
+    "map_rotation": { "type": "number", "default_value": -8 },
+    "map_tilt_x": { "type": "number", "default_value": 0 },
+    "map_tilt_y": { "type": "number", "default_value": 0 },
+    "map_opacity": { "type": "number", "default_value": 100 },
+    "map_fade_left": { "type": "number", "default_value": 35 },
+    "map_fade_bottom": { "type": "number", "default_value": 15 },
+    "map_fade_strength": { "type": "number", "default_value": 100 },
+    "map_glow": { "type": "number", "default_value": 60 },
+    "map_blue_intensity": { "type": "number", "default_value": 70 },
+    "state_border_opacity": { "type": "number", "default_value": 45 },
+    "pin_scale": { "type": "number", "default_value": 100 },
+    "pin_glow": { "type": "number", "default_value": 70 },
+    "show_city_label": { "type": "boolean", "default_value": true },
+    "show_city_crest": { "type": "boolean", "default_value": true },
+    "mobile_image_position_x": { "type": "number" },
+    "mobile_image_position_y": { "type": "number" },
+    "mobile_image_scale": { "type": "number" },
+    "mobile_map_position_x": { "type": "number" },
+    "mobile_map_position_y": { "type": "number" },
+    "mobile_map_scale": { "type": "number" },
+    "mobile_map_rotation": { "type": "number" },
+    "mobile_map_opacity": { "type": "number" }
+  }
+}

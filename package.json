@@ -1,0 +1,62 @@
+{
+  "name": "stadtseite-hero-deutschland-map",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "dev:turbo": "next dev --turbopack",
+    "build:turbo": "next build --turbopack",
+    "lint": "eslint",
+    "checks": "bash scripts/run-checks.sh",
+    "qa:hero-colors": "node scripts/qa/sample-hero-colors.mjs",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "geo:update": "tsx scripts/geo/update.ts",
+    "geo:generate": "tsx scripts/geo/generate-all.ts",
+    "geo:localities": "tsx scripts/geo/generate-plz-localities.ts",
+    "geo:crests": "tsx scripts/geo/fetch-city-crests.ts",
+    "geo:crests:missing": "tsx scripts/geo/fetch-city-crests.ts --missing",
+    "geo:crests:sync": "tsx scripts/geo/sync-crests-for-localities.ts",
+    "geo:crests:sync:missing": "tsx scripts/geo/sync-crests-for-localities.ts --missing",
+    "geo:crests:enrich": "tsx scripts/geo/sync-crests-for-localities.ts --enrich-only",
+    "geo:validate": "tsx scripts/geo/validate-geo-data.ts",
+    "geo:report": "tsx scripts/geo/generate-geo-report.ts",
+    "geo:test": "vitest run src/features/city-hero-map src/lib/geo"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "daisyui": "^5.7.16",
+    "next": "15.5.23",
+    "polylabel": "^2.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.62.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/d3-geo": "^3.1.1",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^20",
+    "@types/polylabel": "^2.0.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^6.0.5",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.23",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.11",
+    "typescript": "^5",
+    "vitest": "^4.1.10"
+  },
+  "description": "Deterministic city hero map for halteverbot123.de Stadtseiten",
+  "engines": {
+    "node": ">=20"
+  }
+}

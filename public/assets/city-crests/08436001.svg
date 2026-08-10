@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="56.411587mm"
+   height="61.953304mm"
+   viewBox="0 0 56.411587 61.953304"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-80.697913,-93.662497)">
+    <path
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1.152;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 136.5335,127.73102 c 0,15.12661 -11.89816,27.30878 -27.02477,27.30878 -15.126605,0 -28.234817,-12.46566 -28.234817,-27.59226 V 94.238497 H 136.5335 Z"
+       id="path4703" />
+    <path
+       style="fill:#259b3a;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.529167;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1"
+       d="m 119.00209,146.12126 c 1.76614,-0.0503 5.28694,0.56843 6.85451,3.01727 -11.07504,8.8333 -25.42917,6.09935 -33.905788,-0.55807 3.151534,-2.86907 4.781158,-2.52593 6.967754,-2.63486 3.493004,-0.174 5.083774,2.51776 9.544064,2.51776 4.4603,0 6.39179,-2.22399 10.53946,-2.3421 z"
+       id="path5594" />
+    <path
+       style="fill:#259b3a;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.529167;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1"
+       d="m 117.23719,139.05933 c 5.80742,-4.12664 11.24115,0.43569 13.00047,5.47209 l -1.54819,1.86566 c -3.18474,-3.23029 -9.89482,-4.49958 -12.24216,-3.72068 -7.80204,2.58891 -7.53191,2.59599 -14.94682,-0.047 -2.367138,-0.84376 -8.910524,0.0677 -12.272884,3.72871 l -1.657852,-1.95403 c 2.881653,-9.40342 11.222764,-7.61834 12.965326,-5.53501 0,-4.62191 3.75111,-8.37302 8.37302,-8.37302 4.6219,0 8.4462,3.53154 8.32909,8.56331 z"
+       id="path5591" />
+    <path
+       id="path1"
+       style="display:inline;fill:#000000;fill-opacity:1;stroke-width:2.91677;stroke-linecap:square;stroke-miterlimit:3.4;stroke-dashoffset:0.264567"
+       d="m 104.35877,96.480782 1.64641,2.393651 V 109.56887 H 95.310738 l -2.393654,-1.64589 v 9.08937 l 2.394172,-1.64693 h 10.693924 v 10.69495 l -1.64641,2.39365 h 9.08936 l -1.64641,-2.39417 v -10.69443 h 10.69444 l 2.39417,1.64693 v -9.08937 l -2.39365,1.64589 H 111.80172 V 98.874952 l 1.64641,-2.39417 z" />
+  </g>
+</svg>

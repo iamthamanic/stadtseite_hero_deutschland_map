@@ -1,0 +1,30 @@
+# Node / tooling
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.env
+.env.local
+.env.*.local
+
+# OS / IDE
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# QA evidence (also under .qa/.gitignore)
+.qa/evidence/
+.qa/test-results/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Generated geo snapshots (optional local downloads — commit generated JSON when intentional)
+scripts/geo/.cache/
+
+# Geo pipeline caches
+scripts/geo/.cache/
+*.br

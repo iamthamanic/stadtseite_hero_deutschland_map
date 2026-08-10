@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "versions": [
+    {
+      "schema_version": 1,
+      "id": "overview-current",
+      "date": "2026-08-07",
+      "title": {
+        "de": "Aktuell",
+        "en": "Current"
+      },
+      "summary": {
+        "de": "Aktueller Stand aus overview.mermaid",
+        "en": "Current state from overview.mermaid"
+      },
+      "mermaid": "flowchart TB\n  subgraph sources [Source Data offline]\n    Destatis[Destatis GV-ISys]\n    PLZ[yetzt/postleitzahlen]\n    BKG[BKG VG250]\n  end\n  subgraph generated [Generated Assets]\n    Cities[cities.generated.json]\n    Points[postcode-points.generated.json]\n    MapGeo[germany-map.generated.json]\n  end\n  subgraph runtime [Runtime React]\n    Visual[CityHeroVisual]\n    Photo[HeroPhotoLayer]\n    Map[GermanyMap + Marker]\n    Host[Existing H1 / Form / Nav]\n  end\n  Destatis --> Cities\n  PLZ --> Points\n  BKG --> MapGeo\n  Cities --> Storyblok[Storyblok city story]\n  Points --> Storyblok\n  Storyblok --> Visual\n  Photo --> Visual\n  MapGeo --> Map\n  Map --> Visual\n  Visual --> Host\n",
+      "source_path": ".project-memory/architecture/overview.mermaid",
+      "is_current": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "stadtseite-hero-deutschland-map",
+  "title": {
+    "de": "City Hero Map (Halteverbot123)",
+    "en": "City Hero Map (Halteverbot123)"
+  },
+  "summary": {
+    "de": "Wiederverwendbarer Stadtseiten-Hero: Foto-Layer, SVG-Deutschlandkarte mit deterministischem Marker, Storyblok-Art-Direction. Geografie vorberechnet (Destatis, PLZ, BKG).",
+    "en": "Reusable city-page hero: photo layer, SVG Germany map with deterministic marker, Storyblok art direction. Geography precomputed (Destatis, postcodes, BKG)."
+  },
+  "packages": ["."],
+  "repository": {
+    "url": null,
+    "default_branch": "main"
+  },
+  "review_status": "needs-review",
+  "confidence": 0.55
+}

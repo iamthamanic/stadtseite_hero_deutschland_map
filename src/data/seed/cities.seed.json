@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "generatedAt": "2026-08-07T00:00:00Z",
+    "source": "seed-until-destatis",
+    "sourceVersion": "seed-1",
+    "generatorVersion": "1",
+    "note": "Replace with Destatis GV-ISys official administrative-seat postcodes"
+  },
+  "data": {
+    "11000000": {
+      "ags": "11000000",
+      "name": "Berlin",
+      "stateCode": "BE",
+      "primaryPostcode": "10178"
+    },
+    "02000000": {
+      "ags": "02000000",
+      "name": "Hamburg",
+      "stateCode": "HH",
+      "primaryPostcode": "20095"
+    },
+    "09162000": {
+      "ags": "09162000",
+      "name": "München",
+      "stateCode": "BY",
+      "primaryPostcode": "80331"
+    },
+    "05315000": {
+      "ags": "05315000",
+      "name": "Köln",
+      "stateCode": "NW",
+      "primaryPostcode": "50667"
+    },
+    "06412000": {
+      "ags": "06412000",
+      "name": "Frankfurt am Main",
+      "stateCode": "HE",
+      "primaryPostcode": "60311"
+    },
+    "14612000": {
+      "ags": "14612000",
+      "name": "Dresden",
+      "stateCode": "SN",
+      "primaryPostcode": "01067"
+    },
+    "01001000": {
+      "ags": "01001000",
+      "name": "Flensburg",
+      "stateCode": "SH",
+      "primaryPostcode": "24937"
+    },
+    "08335043": {
+      "ags": "08335043",
+      "name": "Konstanz",
+      "stateCode": "BW",
+      "primaryPostcode": "78462"
+    },
+    "14626110": {
+      "ags": "14626110",
+      "name": "Görlitz",
+      "stateCode": "SN",
+      "primaryPostcode": "02826"
+    },
+    "10041100": {
+      "ags": "10041100",
+      "name": "Saarbrücken",
+      "stateCode": "SL",
+      "primaryPostcode": "66111"
+    }
+  }
+}

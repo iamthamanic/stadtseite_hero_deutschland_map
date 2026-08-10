@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.0"
+   width="465.53284"
+   height="534.41235"
+   id="svg3768">
+  <defs
+     id="defs3770">
+    <clipPath
+       id="clipPath3480">
+      <path
+         d="M 0.029999,841.95 L 595.29,841.95 L 595.29,0.03 L 0.029999,0.03 L 0.029999,841.95 z"
+         id="path3482" />
+    </clipPath>
+    <clipPath
+       id="clipPath3474">
+      <path
+         d="M -0.138,841.445 L 595.138,841.445 L 595.138,-0.445 L -0.138,-0.445 L -0.138,841.445 z"
+         id="path3476" />
+    </clipPath>
+    <clipPath
+       id="clipPath2444">
+      <path
+         d="M 0.029999,841.95 L 595.29,841.95 L 595.29,0.03 L 0.029999,0.03 L 0.029999,841.95 z"
+         id="path2446" />
+    </clipPath>
+    <clipPath
+       id="clipPath2438">
+      <path
+         d="M -0.138,841.445 L 595.138,841.445 L 595.138,-0.445 L -0.138,-0.445 L -0.138,841.445 z"
+         id="path2440" />
+    </clipPath>
+  </defs>
+  <path
+     d=""
+     id="path5031"
+     style="opacity:1;fill:#f9d100;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.9000001;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="M 461.53284,283.93462 C 461.53284,420.06175 359.11064,530.41234 232.77335,530.41234 C 106.42207,530.41234 4,420.06175 4,283.93462 L 4,4 L 461.30934,4 L 461.53284,283.93462 z"
+     id="path5044"
+     style="fill:#d8201f;fill-opacity:1;stroke:#1b1a1c;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="M 160.48604,437.42991 L 311.01305,50.528447 L 234.57355,126.96795 L 158.13405,45.824478 L 312.18905,440.95789 L 234.57355,363.3424 L 160.48604,437.42991 z"
+     id="path3248"
+     style="fill:#ffffff;fill-rule:evenodd;stroke:#1b1a1c;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  <path
+     d="M 42.886817,169.89167 L 429.78827,320.41868 L 353.34877,243.97918 L 434.49224,167.53968 L 39.358837,321.59468 L 116.97433,243.97918 L 42.886817,169.89167 z"
+     id="path3250"
+     style="fill:#ffffff;fill-rule:evenodd;stroke:#1b1a1c;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+</svg>

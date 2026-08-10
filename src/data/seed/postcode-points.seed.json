@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "generatedAt": "2026-08-07T00:00:00Z",
+    "source": "seed",
+    "sourceVersion": "seed-1",
+    "generatorVersion": "1",
+    "note": "Overwrite via scripts/geo/generate-postcode-points.ts from yetzt/postleitzahlen"
+  },
+  "data": {
+    "10178": { "postcode": "10178", "lat": 52.520008, "lng": 13.404954, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "20095": { "postcode": "20095", "lat": 53.551086, "lng": 9.993682, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "80331": { "postcode": "80331", "lat": 48.137154, "lng": 11.576124, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "50667": { "postcode": "50667", "lat": 50.937531, "lng": 6.960279, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "60311": { "postcode": "60311", "lat": 50.110924, "lng": 8.682127, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "01067": { "postcode": "01067", "lat": 51.050407, "lng": 13.737262, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "24937": { "postcode": "24937", "lat": 54.793743, "lng": 9.446996, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "78462": { "postcode": "78462", "lat": 47.677946, "lng": 9.173238, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "02826": { "postcode": "02826", "lat": 51.151826, "lng": 14.968561, "source": "seed", "sourceVersion": "seed-1", "method": "seed" },
+    "66111": { "postcode": "66111", "lat": 49.240157, "lng": 6.996933, "source": "seed", "sourceVersion": "seed-1", "method": "seed" }
+  }
+}
