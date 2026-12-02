@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generatedAt": "2026-08-09T18:42:48.040Z",
+    "generatedAt": "2026-12-02T01:21:04.252Z",
     "source": "wikidata-P94+commons",
     "sourceVersion": "2",
     "generatorVersion": "2",
@@ -10046,7 +10046,8 @@
       "01057028": "/assets/city-crests/01057028.svg",
       "Pöhl": "/assets/city-crests/07141111.svg",
       "07141111": "/assets/city-crests/07141111.svg"
-    }
+    },
+    "preserved": "fetch-city-crests"
   },
   "data": {
     "10041100": {
